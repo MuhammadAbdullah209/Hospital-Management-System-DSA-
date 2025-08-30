@@ -83,6 +83,7 @@ void text_animation(const char a[100])
     int i;
     double k;
     for (i = 0; a[i] != '\0'; i++)
+    
     {
         for (k = 0; k < 100000; k++)
             ;
